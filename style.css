@@ -1,0 +1,78 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.head{
+    display: flex;
+    flex-direction: column;
+    width: auto;
+    height: 400px;
+    justify-content: center;
+    align-items: center;
+    background-image: url("SITAPUR.png");
+    margin-bottom: 0px;
+}
+#head-text{
+    color: #ffffff;
+    background: #ff9f1c;
+    margin-bottom: 5px;
+}
+#dis{
+    margin-top: 5px;
+    color: #ffffff;
+    background: #2ec4b6;
+}
+body{
+    margin: 0px;
+}
+.b{
+    padding: 50px;
+    background-color:#cbf3f0 ;
+    text-align: center;
+}
+.hero{
+    display: flex;
+    width: auto;
+    height: 400px;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+}
+.image{
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+.places{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+}
+.card-block{
+    display: block;
+    width: 400px;
+    height: 400px;
+    margin: 50px AUTO;
+}
+.profile-pic{
+    width: 150px;
+}
+.card{
+    margin: 0 auto;
+    display: flex;
+    width: 400px;
+    padding: 20px;
+    justify-content: space-around;
+    text-align: center;
+    background: #ddebf8;
+    color: #2b2839;
+    border-bottom: 6px solid #d8cefe;
+}
+.dot-border{
+    border: 1px dotted blue;
+}
